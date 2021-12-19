@@ -25,12 +25,12 @@ Optionally you can pass the end byte as an argument, for example a blank x'40' o
 If it's not guaranteed that the end byte is present you can pass the maximum length via the STRLEN argument. <br>
 
 ### Usage
-LENGTH   STR=R1,STRLEN=R2
+LENGTH   STR=R1,STRLEN=R2 <br>
 or <br>
-LENGTH   STR=R1,END=X'40'
+LENGTH   STR=R1,END=X'40'<br>
 
 
 ### Arguments
-STR = address of the beginning of the string 
-END = (optional) end byte, default is 0
-STRLEN = (optional) max. length
+STR = address of the beginning of the string <br>
+END = (optional) end byte, default is 0 <br>
+STRLEN = (optional) max. length <br>
