@@ -50,10 +50,25 @@ You can only use this if the length of the string is known, for example by using
 COUNT starts searching for the byte you passed via the CHAR Keyword by using the SRST instruction and stops after STRLEN bytes are checked.
 
 ### Usage
-LENGTH   STR=R1,CHAR=c',',STRLEN=R2 <br>
+LENGTH   STR=R2,CHAR=c',',STRLEN=R3 <br>
 
 
 ### Arguments
 STR = address of the beginning of the string <br>
 CHAR = character or byte to count <br>
+STRLEN = length of the string<br>
+
+
+## WORDS
+Another macro that uses the SRST instruction to count the number of words within a string. A word is defined as any number of characters that are separated by one or more blanks x'40'. <br>
+If you don't pass the length of the string via STRLEN then the string must be terminated by x'00' because the WORDS macro then calculates the length by looking for the null terminator.
+
+### Usage
+WORDS   STR=R2 <br>
+or <br>
+WORDS   STR=R2,STRLEN=R3 <br>
+
+
+### Arguments
+STR = address of the beginning of the string <br>
 STRLEN = length of the string<br>
