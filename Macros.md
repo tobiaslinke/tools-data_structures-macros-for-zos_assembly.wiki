@@ -22,13 +22,15 @@ or <br>
 With this macro you can dynamically calculate the actual length of a string. <br>
 The string itself must be terminated by special byte, by default a x'00' byte (c-strings). <br>
 Optionally you can pass the end byte as an argument, for example a blank x'40' or any other. <br>
-
-### Arguments
-LENGTH   &STR=,
-&END=0,
-&STRLEN=
+If it's not guaranteed that the end byte is present you can pass the maximum length via the STRLEN argument. <br>
 
 ### Usage
-LENGTH   STR=,&END=0,&STRLEN=
+LENGTH   STR=R1,STRLEN=R2
 or <br>
-LENGTH   STR=,END=,STRLEN=
+LENGTH   STR=R1,END=X'40'
+
+
+### Arguments
+STR = address of the beginning of the string 
+END = (optional) end byte, default is 0
+STRLEN = (optional) max. length
