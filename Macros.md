@@ -16,6 +16,14 @@ This is the counterpart to L2H. The high half of R2 is copied to the low half of
 ### Usage
 H2L R1 <br>
 or <br>
+H2L R1,R2 <br>
+
+## SWAP
+This is another useful macro that uses the RISBG instruction to swap the low half with the high half of one register. Where the L2H and H2L <br> macros make a copy and overwrite the value of the target, the SWAP macro exchanges both halves of the register and no values are lost. <br>
+You can use this to for example store two 4 byte addresses in one register and swap them whenever you execute an instruction that needs the address to be in the lower half. 
+
+### Usage
+SWAP R1
 
 
 ## LENGTH
