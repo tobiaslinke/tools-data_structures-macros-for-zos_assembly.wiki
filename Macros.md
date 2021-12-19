@@ -20,7 +20,7 @@ or <br>
 
 ## LENGTH
 With this macro you can dynamically calculate the actual length of a string. <br>
-The string itself must be terminated by special byte, by default a x'00' byte (c-strings). <br>
+The string itself must be terminated by a special byte, by default a x'00' byte (c-strings). <br>
 Optionally you can pass the end byte as an argument, for example a blank x'40' or any other. <br>
 If it's not guaranteed that the end byte is present you can pass the maximum length via the STRLEN argument. <br>
 
