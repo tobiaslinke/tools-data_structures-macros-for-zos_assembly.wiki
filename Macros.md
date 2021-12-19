@@ -16,4 +16,19 @@ This is the counterpart to L2H. The high half of R2 is copied to the low half of
 ### Usage
 H2L R1 <br>
 or <br>
-H2L R1,R2
+
+
+## LENGTH
+With this macro you can dynamically calculate the actual length of a string. <br>
+The string itself must be terminated by special byte, by default a x'00' byte (c-strings). <br>
+Optionally you can pass the end byte as an argument, for example a blank x'40' or any other. <br>
+
+### Arguments
+LENGTH   &STR=,
+&END=0,
+&STRLEN=
+
+### Usage
+LENGTH   STR=,&END=0,&STRLEN=
+or <br>
+LENGTH   STR=,END=,STRLEN=
