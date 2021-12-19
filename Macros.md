@@ -1,6 +1,8 @@
 ## L2H
-Copies the low half of R1 into the high half of R2. 
-This is useful to store 32 bit values by making use of the full 64 bit registers instead of storing them to memory. 
+Copies the low half of R1 into the high half of R2. <br>
+This is useful to store 32 bit values by making use of the full 64 bit registers instead of storing them to memory. <br>
+This macros is an overlay to the very powerful RISBG instruction and makes it easier to use and read/understand in your source code. <br>
+Don't forget to use a Format 4 save area or the Linkage Stack to save the full 64 bit registers of your calling program.
 
 ### Usage
 L2H R1 <br>
