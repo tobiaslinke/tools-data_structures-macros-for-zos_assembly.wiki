@@ -34,3 +34,18 @@ LENGTH   STR=R1,END=X'40'<br>
 STR = address of the beginning of the string <br>
 END = (optional) end byte, default is 0 <br>
 STRLEN = (optional) max. length <br>
+
+
+## COUNT
+This macro works similar to the LENGTH macro but it counts all occurrences of a character or byte that you pass as an argument. <br>
+You can only use this if the length of the string is known, for example by using LENGTH first. <br>
+COUNT starts searching for the byte you passed via the CHAR Keyword by using the SRST instruction and stops after STRLEN bytes are checked.
+
+### Usage
+LENGTH   STR=R1,CHAR=c',',STRLEN=R2 <br>
+
+
+### Arguments
+STR = address of the beginning of the string <br>
+CHAR = character or byte to count <br>
+STRLEN = length of the string<br>
